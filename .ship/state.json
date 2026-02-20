@@ -1,0 +1,12 @@
+{
+  "project": "shipdeck",
+  "feature": "open-source-release",
+  "phase": "complete",
+  "current_task": 9,
+  "total_tasks": 9,
+  "completed_tasks": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "skipped_tasks": [],
+  "failed_tasks": [],
+  "created_at": "2026-02-19T12:00:00Z",
+  "updated_at": "2026-02-19T12:30:00Z"
+}

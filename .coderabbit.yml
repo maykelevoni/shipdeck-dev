@@ -1,0 +1,47 @@
+# CodeRabbit Configuration File
+#
+# Documentation: https://docs.coderabbit.ai
+
+language: "en-US"
+
+# Reviews are summarized in a table format
+review_summary_table:
+  enabled: true
+
+# Optimizes summary generation
+optimized_review_generation: true
+
+# Provides a high level summary of the review
+high_level_summary: true
+
+# Specific instructions for reviewing
+reviews:
+  # Path to files that should always be reviewed
+  include:
+    - "app/**/*.tsx"
+    - "app/**/*.ts"
+    - "lib/**/*.ts"
+    - "components/**/*.tsx"
+    - "db/**/*.ts"
+
+  # Path to files that should be excluded
+  exclude:
+    - "node_modules/**"
+    - ".next/**"
+    - "*.md"
+
+# Chat instructions
+chat:
+  # Custom instructions for AI assistant
+  instructions: |
+    - Focus on TypeScript strict mode compliance
+    - Check for security vulnerabilities
+    - Verify auth checks on API routes
+    - Ensure CSP headers are updated for external services
+    - Check for proper error handling
+    - Verify no placeholder images are used
+
+# Custom questions
+questions:
+  - "Does this change follow the project's workflow rules?"
+  - "Are all tasks in tasks.md properly tracked?"
